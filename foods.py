@@ -9,3 +9,11 @@ print(my_foods)
 
 print("\nMy friend's favorite foods are:")
 print(friend_foods)
+
+print("\nMy favorite foods are:")
+for food in my_foods:
+    print(food)
+
+print("\nMy friend's favorite foods are:")
+for food in friend_foods:
+    print(food)
