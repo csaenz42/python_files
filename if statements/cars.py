@@ -20,3 +20,4 @@ car = 'Audi'
 car.lower() == 'audi'
 # This would return True because we have used the method .lower() to temporarily lower the case of the assigned variable 
 # check if it would then be True. 
+
